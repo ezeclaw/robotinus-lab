@@ -1,0 +1,3 @@
+# Laboratorio
+
+- [Mudanza](https://lab.robotinus.com/mudanza/): propuesta de PDF imprimible para organizar cajas. En preparación.
