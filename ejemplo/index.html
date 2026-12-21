@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="lab-exp" content="ejemplo"><meta name="robots" content="noindex">
+<title>Ejemplo de experimento</title>
+<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:0 auto;padding:1.5em;line-height:1.5}
+.boton{display:inline-block;background:#1d3557;color:#fff;padding:.8em 1.4em;border-radius:10px;border:0;font-size:1.1em;cursor:pointer}
+.aviso{background:#fff3cd;padding:1em;border-radius:10px;margin-top:1em}</style></head>
+<body>
+<h1>Título que promete un resultado concreto</h1>
+<p>Una frase que explica qué recibe la persona y en cuánto tiempo.</p>
+<p><b>US$4.99</b></p>
+<button class="boton" data-lab="pagar">Lo quiero</button>
+<div class="aviso" data-lab="aviso" hidden>
+  <p><b>Todavía lo estamos preparando y no te cobramos nada.</b> Déjanos tu email y te avisamos apenas esté listo.</p>
+  <form data-lab="interes">
+    <input type="email" required placeholder="tu@email.com">
+    <label><input type="checkbox" required> Acepto que me escriban solo para avisarme de este producto
+      (<a href="../privacidad.html">privacidad</a>).</label>
+    <button class="boton" type="submit">Avísame</button>
+    <p class="lab-mensaje"></p>
+  </form>
+</div>
+<script src="../lab.js"></script>
+</body></html>
