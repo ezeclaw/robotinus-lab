@@ -1,3 +1,4 @@
 # Laboratorio
 
 - [Mudanza](https://lab.robotinus.com/mudanza/): propuesta de PDF imprimible para organizar cajas. En preparación.
+- [Notas de voz](https://lab.robotinus.com/notas-de-voz/): propuesta de servicio que pasa un audio a texto y resumen, pago por audio. En preparación.
