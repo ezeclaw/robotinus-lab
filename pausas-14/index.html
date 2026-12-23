@@ -1,0 +1,26 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="lab-exp" content="pausas-14"><title>Acortar silencios de pódcast y descargar WAV</title>
+<meta name="description" content="Edita pausas largas de una grabación de voz en tu navegador. Escucha el resultado y descarga el WAV gratis.">
+<style>
+body{background:#112832;color:#effaf7;max-width:650px;margin:6vh auto;padding:0 5%;font:18px/1.55 system-ui}
+h1{font-size:clamp(36px,7vw,64px);line-height:1.04;letter-spacing:-.045em}
+a,small{color:#8af1c3}section{background:#203e49;padding:6%;border-radius:20px;margin:2em 0}
+button,input::file-selector-button{cursor:pointer;border:none;border-radius:9px;background:#95f3c6;color:#102930;font:bold 16px system-ui;padding:14px}
+input,audio{width:100%;margin:12px 0}button:disabled{opacity:.5}
+</style>
+<small>LABORATORIO　 /　 AUDIO</small>
+<h1>Menos pausas,<br>más conversación.</h1>
+<p>Acorta silencios de más de un segundo a unos 0,4 s y ajusta el pico de volumen. Tu archivo se procesa en este dispositivo.</p>
+<section><label>Fragmento propio de voz · WAV o MP3 hasta 15 MB
+<input id="file" type="file" accept=".wav,.mp3"></label>
+<button id="run">Editar gratis</button>
+<p role="status" id="msg"></p>
+<div hidden id="result"><audio controls id="play"></audio><a id="save" download="editado.wav">Descargar WAV mono</a></div>
+<small>Revisa los cortes con auriculares. El ruido puede ocultar pausas y las voces muy bajas pueden perderse.</small></section>
+<h2>¿Editas varios episodios?</h2>
+<p>Versión prevista con edición por lote de hasta cinco episodios completos y revisión de cada corte. US$14 por lote.</p>
+<button data-lab="pagar">Lo quiero</button>
+<div hidden data-lab="aviso"><p>Todavía lo estamos preparando. No te cobramos nada. ¿Te sirve este precio?</p>
+<button data-lab="clic" onclick="this.disabled=true;this.textContent='Gracias por tu respuesta'">Sí, lo pagaría a US$14 por la versión completa</button></div>
+<p><a href="../privacidad.html">Privacidad</a></p>
+<script src="../audio.js"></script><script src="../lab.js"></script></html>
